@@ -15,7 +15,7 @@ Java Questions
 - It means main() not belong to any specific objects.
 
 5. Why can’t you access “non-static variables” in the “static” context?
- - Static mean that it is belong to any class and can use in any object but non-static is bond with object that can't use in other object.
+- Static mean that it is belong to any class and can use in any object but non-static is bond with object that can't use in other object.
 
 6. What is a constructor? What does a “default constructor” look like? 
 - It is a thing that is the initial of the class. Default constructor looks like constructor(){...}
