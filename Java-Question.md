@@ -21,6 +21,7 @@ Java Questions
 - It is a thing that is the initial of the class. Default constructor looks like constructor(){...}
 
 7. What is the difference between String s1 = new String(“CSC105”); and String s2 = “CSC105”;? 
+
 -For s1, it declare a new String but s2 it assign CSC105 to s2.
 
 8. What is the difference between the “==” operator and the “equals” method? 
@@ -32,7 +33,7 @@ Java Questions
 10. What is the difference between the “final” keyword and the “finally” keyword? 
 -Finally is used to place important code, it will be executed whether exception is handled or not but final is used to make class, method and variable cannot be changed.
 
-11. What are Java’s “enum” classes? 
+11. What are Java’s “enum” classes?
 -It is a data type that enables for a variable to be a set of predefined constants which is can created.  
 
 12. What are the basic “Interfaces” of the Java Collections Framework (JCF)? 
