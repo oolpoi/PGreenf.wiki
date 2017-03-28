@@ -7,6 +7,7 @@ Java Questions
 - JDE is used for development a Java programs. JRE is used for run programs that used Java language. 
 
 3. What are the primitive data types supported by Java? What is “Autoboxing and Unboxing”?  
+
 -The primitive data types are  byte, int, long, short, float, double, Boolean ,and char.
 -Autoboxing is any of data type can change into another data types without error and using casting.
 -Unboxing is changing reference type to value type.
@@ -34,7 +35,9 @@ Java Questions
 -Finally is used to place important code, it will be executed whether exception is handled or not but final is used to make class, method and variable cannot be changed.
 
 11. What are Java’s “enum” classes?
+
 -It is a data type that enables for a variable to be a set of predefined constants which is can created.  
 
 12. What are the basic “Interfaces” of the Java Collections Framework (JCF)? 
+
 -There are Collection interface, Set interface,  List interface, Queue interface, Deque interface, Map interface, SortedSet interface and SortedMap interface.
