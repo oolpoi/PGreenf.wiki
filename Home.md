@@ -1,10 +1,10 @@
 Welcome to the PGreenf wiki!
 
 To play game 
--Open the project in Castle defense file
+- Open the project in CastleDefense(final) file
 
 To watch a video
--Open Gameplay.mp4 file
+- Open VideoGamePlay(final).mp4 file
 
 To get the Instruction
--Open How to play file 
+- Open How to play file 
